@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning How to Learn - Presentation</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #000;
+        color: #fff;
+        overflow: hidden;
+      }
+
+      .slide {
+        display: none;
+        width: 100vw;
+        height: 100vh;
+        padding: 60px;
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        position: relative;
+        animation: slideIn 0.6s ease;
+      }
+
+      .slide.active {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateX(100px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      h1 {
+        font-size: 4em;
+        margin-bottom: 30px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      h2 {
+        font-size: 3em;
+        margin-bottom: 40px;
+        color: #667eea;
+      }
+
+      h3 {
+        font-size: 2em;
+        margin: 30px 0 20px 0;
+        color: #f39c12;
+      }
+
+      .subtitle {
+        font-size: 2em;
+        color: #ddd;
+        margin-bottom: 20px;
+      }
+
+      .content {
+        font-size: 1.5em;
+        line-height: 1.8;
+        max-width: 1200px;
+      }
+
+      .highlight {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        padding: 5px 15px;
+        border-radius: 8px;
+        font-weight: bold;
+      }
+
+      .two-column {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        margin-top: 30px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 30px;
+        border-radius: 15px;
+        border-left: 5px solid #667eea;
+        backdrop-filter: blur(10px);
+      }
+
+      .card.red {
+        border-left-color: #e74c3c;
+      }
+
+      .card.blue {
+        border-left-color: #3498db;
+      }
+
+      .card.green {
+        border-left-color: #2ecc71;
+      }
+
+      .card.yellow {
+        border-left-color: #f39c12;
+      }
+
+      ul,
+      ol {
+        margin-left: 40px;
+        margin-top: 20px;
+      }
+
+      li {
+        margin: 15px 0;
+        font-size: 1.3em;
+      }
+
+      .big-number {
+        font-size: 8em;
+        font-weight: bold;
+        color: #667eea;
+        text-align: center;
+        margin: 40px 0;
+      }
+
+      .quote {
+        font-size: 1.8em;
+        font-style: italic;
+        text-align: center;
+        padding: 40px;
+        border-left: 5px solid #667eea;
+        margin: 40px 0;
+        background: rgba(102, 126, 234, 0.1);
+        border-radius: 10px;
+      }
+
+      .controls {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        display: flex;
+        gap: 15px;
+        z-index: 1000;
+      }
+
+      button {
+        padding: 15px 30px;
+        font-size: 1.2em;
+        background: rgba(102, 126, 234, 0.3);
+        color: white;
+        border: 2px solid #667eea;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+      }
+
+      button:hover {
+        background: #667eea;
+        transform: scale(1.05);
+      }
+
+      .slide-number {
+        position: fixed;
+        bottom: 30px;
+        left: 30px;
+        font-size: 1.2em;
+        color: #888;
+      }
+
+      .icon {
+        font-size: 3em;
+        margin-bottom: 20px;
+        display: block;
+      }
+
+      .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .emphasis {
+        font-size: 1.8em;
+        color: #f39c12;
+        font-weight: bold;
+        text-align: center;
+        margin: 30px 0;
+      }
+
+      strong {
+        color: #667eea;
+      }
+
+      .center {
+        text-align: center;
+      }
+
+      @media (max-width: 1200px) {
+        .slide {
+          padding: 40px;
+        }
+        h1 {
+          font-size: 3em;
+        }
+        h2 {
+          font-size: 2.5em;
+        }
+        .content {
+          font-size: 1.3em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Slide 1: Title -->
+    <div class="slide active">
+      <div class="center">
+        <h1>🧠 LEARNING HOW TO LEARN</h1>
+        <p class="subtitle">The Meta-Skill That Unlocks Everything</p>
+        <p class="content" style="margin-top: 60px; color: #888">
+          Press → to begin
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 2: Why This Matters -->
+    <div class="slide">
+      <h2>Why This Matters</h2>
+      <div class="content">
+        <div class="quote">
+          "The illiterate of the 21st century will not be those who cannot read
+          and write, but those who cannot learn, unlearn, and relearn."
+          <br /><br />— Alvin Toffler
+        </div>
+        <ul>
+          <li>
+            The <span class="highlight">half-life of skills</span> is shrinking
+            rapidly
+          </li>
+          <li>What you learned 5 years ago might be obsolete today</li>
+          <li>
+            But if you master <strong>how to learn</strong>, you'll never become
+            obsolete
+          </li>
+          <li>You'll adapt, evolve, and stay relevant</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Slide 3: The Problem -->
+    <div class="slide">
+      <h2>The Problem</h2>
+      <div class="content">
+        <p class="emphasis">Most people were never taught HOW to learn</p>
+        <div class="two-column" style="margin-top: 60px">
+          <div class="card red">
+            <span class="icon">❌</span>
+            <h3>Traditional Education</h3>
+            <p>Focuses on WHAT to learn, not HOW to learn</p>
+          </div>
+          <div class="card red">
+            <span class="icon">📚</span>
+            <h3>Passive Learning</h3>
+            <p>Lectures, highlighting, rereading - all ineffective</p>
+          </div>
+        </div>
+        <div class="two-column">
+          <div class="card red">
+            <span class="icon">⏰</span>
+            <h3>Time Wasted</h3>
+            <p>Hours of studying with minimal retention</p>
+          </div>
+          <div class="card red">
+            <span class="icon">😰</span>
+            <h3>Frustration</h3>
+            <p>"I'm just not good at learning"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4: Section - The Lies -->
+    <div class="slide">
+      <h2>PART 1: THE LIES</h2>
+      <p class="content">Myths that hold you back from effective learning</p>
+      <div class="big-number">4</div>
+      <p class="emphasis">Common lies we need to unlearn</p>
+    </div>
+
+    <!-- Slide 5: Lie 1 -->
+    <div class="slide">
+      <h2>Lie #1: "Follow Your Passion"</h2>
+      <div class="content">
+        <div class="card red">
+          <h3>❌ The Myth</h3>
+          <p>Find your passion first, and success will follow naturally</p>
+        </div>
+        <div class="card green" style="margin-top: 30px">
+          <h3>✅ The Reality</h3>
+          <p><strong>Passion is developed through competence</strong></p>
+          <p style="margin-top: 20px">
+            You become passionate about things you're good at, not the other way
+            around
+          </p>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          Better approach: Follow your <span class="highlight">curiosity</span>,
+          build <span class="highlight">skills deliberately</span>, and passion
+          will emerge
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 6: Lie 2 -->
+    <div class="slide">
+      <h2>Lie #2: "You Can Avoid Risk"</h2>
+      <div class="content">
+        <div class="card red">
+          <h3>❌ The Myth</h3>
+          <p>The safest path is to minimize risk and play it safe</p>
+        </div>
+        <div class="card green" style="margin-top: 30px">
+          <h3>✅ The Reality</h3>
+          <p><strong>The biggest risk is trying to avoid all risks</strong></p>
+          <p style="margin-top: 20px">
+            Not learning, not growing, not adapting - these are the real dangers
+          </p>
+          <p style="margin-top: 20px">
+            Every comfort zone eventually becomes a danger zone
+          </p>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          Better approach: Take
+          <span class="highlight">calculated risks</span> and learn to manage
+          them
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 7: Lie 3 -->
+    <div class="slide">
+      <h2>Lie #3: "Trust This One Person"</h2>
+      <div class="content">
+        <div class="card red">
+          <h3>❌ The Myth</h3>
+          <p>
+            Find a single guru or mentor and follow their advice exclusively
+          </p>
+        </div>
+        <div class="card green" style="margin-top: 30px">
+          <h3>✅ The Reality</h3>
+          <p><strong>No single person has all the answers</strong></p>
+          <p style="margin-top: 20px">Every expert has blind spots</p>
+          <p style="margin-top: 20px">
+            The most successful learners synthesize insights from multiple
+            sources
+          </p>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          Better approach: Learn from
+          <span class="highlight">many sources</span>, think
+          <span class="highlight">critically</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 8: Lie 4 -->
+    <div class="slide">
+      <h2>Lie #4: "The 10,000 Hours Rule"</h2>
+      <div class="content">
+        <div class="card red">
+          <h3>❌ The Myth</h3>
+          <p>Just put in 10,000 hours and you'll become an expert</p>
+        </div>
+        <div class="card green" style="margin-top: 30px">
+          <h3>✅ The Reality</h3>
+          <p><strong>Mindless repetition doesn't create mastery</strong></p>
+          <p style="margin-top: 20px">
+            You need <span class="highlight">deliberate practice</span>:
+          </p>
+          <ul>
+            <li>Focused, challenging work</li>
+            <li>Pushes beyond current abilities</li>
+            <li>Immediate feedback</li>
+          </ul>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          1 hour of deliberate practice > 10 hours of mindless repetition
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 9: Section - The Pillars -->
+    <div class="slide">
+      <h2>PART 2: THE PILLARS</h2>
+      <p class="content">Core principles of effective learning</p>
+      <div class="big-number">4</div>
+      <p class="emphasis">Foundations that accelerate your learning</p>
+    </div>
+
+    <!-- Slide 10: Pillar 1 -->
+    <div class="slide">
+      <h2>Pillar #1: Everything is a Game</h2>
+      <div class="content">
+        <p class="emphasis">Gamification is a powerful mindset shift</p>
+        <div class="grid-4">
+          <div class="card blue">
+            <span class="icon">🎯</span>
+            <h3>Clear Objectives</h3>
+            <p>Know exactly what you're trying to achieve</p>
+          </div>
+          <div class="card blue">
+            <span class="icon">📊</span>
+            <h3>Track Progress</h3>
+            <p>Monitor improvement and celebrate wins</p>
+          </div>
+          <div class="card blue">
+            <span class="icon">🎮</span>
+            <h3>Embrace Failure</h3>
+            <p>Mistakes are learning opportunities</p>
+          </div>
+          <div class="card blue">
+            <span class="icon">💪</span>
+            <h3>Intrinsic Motivation</h3>
+            <p>Enjoy the process, not just outcomes</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 11: Pillar 2 -->
+    <div class="slide">
+      <h2>Pillar #2: The Feynman Technique</h2>
+      <div class="content">
+        <p style="margin-bottom: 40px">
+          Force yourself to truly understand concepts
+        </p>
+        <div class="card blue">
+          <h3>The 4 Steps:</h3>
+          <ol>
+            <li><strong>Choose</strong> a concept you want to learn</li>
+            <li>
+              <strong>Explain</strong> it in simple terms (as if teaching a
+              child)
+            </li>
+            <li><strong>Identify gaps</strong> in your explanation</li>
+            <li>
+              <strong>Review and simplify</strong> until it's crystal clear
+            </li>
+          </ol>
+        </div>
+        <div class="quote" style="margin-top: 40px">
+          "If you can't explain it simply, you don't understand it well enough"
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 12: Pillar 3 -->
+    <div class="slide">
+      <h2>Pillar #3: Trunk-Based Knowledge</h2>
+      <div class="content">
+        <p class="emphasis">Build a knowledge tree, not a pile of facts</p>
+        <div class="two-column" style="margin-top: 50px">
+          <div class="card blue">
+            <span class="icon">🌳</span>
+            <h3>Trunk</h3>
+            <p>Core principles and foundational concepts</p>
+          </div>
+          <div class="card blue">
+            <span class="icon">🌿</span>
+            <h3>Branches</h3>
+            <p>Major topics and themes</p>
+          </div>
+        </div>
+        <div class="card blue" style="margin-top: 30px">
+          <span class="icon">🍃</span>
+          <h3>Leaves</h3>
+          <p>Specific details and examples</p>
+        </div>
+        <p style="margin-top: 40px; font-size: 1.4em">
+          Start with the <span class="highlight">trunk</span> - everything else
+          connects to it
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 13: Pillar 4 -->
+    <div class="slide">
+      <h2>Pillar #4: Efficiency Trumps Grit</h2>
+      <div class="content">
+        <p class="emphasis">Working smarter beats working harder</p>
+        <div class="grid-4" style="margin-top: 50px">
+          <div class="card blue">
+            <span class="icon">🎯</span>
+            <h3>High-Leverage</h3>
+            <p>Focus on 80/20 activities</p>
+          </div>
+          <div class="card blue">
+            <span class="icon">🧪</span>
+            <h3>Proven Techniques</h3>
+            <p>Spaced repetition, active recall</p>
+          </div>
+          <div class="card blue">
+            <span class="icon">✂️</span>
+            <h3>Eliminate Waste</h3>
+            <p>Cut passive learning</p>
+          </div>
+          <div class="card blue">
+            <span class="icon">🎨</span>
+            <h3>Optimize Environment</h3>
+            <p>Remove distractions</p>
+          </div>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">Direction > Speed</p>
+      </div>
+    </div>
+
+    <!-- Slide 14: Knowledge Management -->
+    <div class="slide">
+      <h2>Knowledge Management</h2>
+      <div class="content">
+        <p style="margin-bottom: 40px">
+          In the information age, managing knowledge is a competitive advantage
+        </p>
+        <div class="two-column">
+          <div class="card yellow">
+            <span class="icon">📚</span>
+            <h3>PKM</h3>
+            <p><strong>Personal Knowledge Management</strong></p>
+            <p style="margin-top: 15px">
+              Capture, organize, and retrieve knowledge for your goals
+            </p>
+            <p style="margin-top: 15px">Build your "second brain"</p>
+          </div>
+          <div class="card yellow">
+            <span class="icon">🗂️</span>
+            <h3>PIM</h3>
+            <p><strong>Personal Information Management</strong></p>
+            <p style="margin-top: 15px">
+              Organize daily information: emails, files, tasks, calendar
+            </p>
+            <p style="margin-top: 15px">Reduce cognitive load</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 15: PKM System -->
+    <div class="slide">
+      <h2>Building Your PKM System</h2>
+      <div class="content">
+        <div class="grid-4">
+          <div class="card yellow">
+            <span class="icon">📝</span>
+            <h3>Capture</h3>
+            <p>Write down insights and ideas as they occur</p>
+          </div>
+          <div class="card yellow">
+            <span class="icon">🔗</span>
+            <h3>Connect</h3>
+            <p>Link related ideas - your brain works through associations</p>
+          </div>
+          <div class="card yellow">
+            <span class="icon">💡</span>
+            <h3>Create</h3>
+            <p>Use your knowledge base to generate new outputs</p>
+          </div>
+          <div class="card yellow">
+            <span class="icon">🔄</span>
+            <h3>Review</h3>
+            <p>Regularly revisit and update your knowledge</p>
+          </div>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          Goal: Make it <span class="highlight">frictionless</span> to use
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 16: Embrace Uncertainty -->
+    <div class="slide">
+      <h2>Be Comfortable with Uncertainty</h2>
+      <div class="content">
+        <div class="quote">
+          "The fundamental cause of trouble is that in the modern world the
+          stupid are cocksure while the intelligent are full of doubt." —
+          Bertrand Russell
+        </div>
+        <div class="two-column" style="margin-top: 50px">
+          <div class="card green">
+            <h3>The Paradox</h3>
+            <p>The more you learn, the more you realize you don't know</p>
+            <p style="margin-top: 20px">
+              This is a <strong>sign of growth</strong>, not weakness
+            </p>
+          </div>
+          <div class="card green">
+            <h3>The Power</h3>
+            <p>Accepting ignorance accelerates learning</p>
+            <p style="margin-top: 20px">Questions reveal more than answers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 17: Growth Mindset -->
+    <div class="slide">
+      <h2>Fixed vs. Growth Mindset</h2>
+      <div class="content">
+        <div class="two-column">
+          <div class="card red">
+            <h3>❌ Fixed Mindset</h3>
+            <ul>
+              <li>"I'm not good at this"</li>
+              <li>"This is too hard"</li>
+              <li>"I made a mistake"</li>
+              <li>"I'll never be that good"</li>
+            </ul>
+          </div>
+          <div class="card green">
+            <h3>✅ Growth Mindset</h3>
+            <ul>
+              <li>"I'm not good at this <strong>yet</strong>"</li>
+              <li>"This is a good <strong>challenge</strong>"</li>
+              <li>"Mistakes help me <strong>learn</strong>"</li>
+              <li>"Their success shows what's <strong>possible</strong>"</li>
+            </ul>
+          </div>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          One word can change everything: <span class="highlight">YET</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 18: Map Your Knowledge -->
+    <div class="slide">
+      <h2>Map Your Known Unknowns</h2>
+      <div class="content">
+        <div class="card blue" style="margin-bottom: 30px">
+          <h3>1. What I know I know</h3>
+          <p>Confirmed competencies ✅</p>
+        </div>
+        <div class="card yellow" style="margin-bottom: 30px">
+          <h3>2. What I know I don't know</h3>
+          <p>Identified gaps - <strong>Actionable!</strong> 🎯</p>
+        </div>
+        <div class="card red">
+          <h3>3. What I don't know I don't know</h3>
+          <p>Blind spots - <strong>Seek feedback!</strong> 🔍</p>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          Move items from 3 → 2 → 1
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 19: SMART Goals -->
+    <div class="slide">
+      <h2>Set SMART Goals</h2>
+      <div class="content">
+        <p class="emphasis">Vague goals lead to vague results</p>
+        <div class="grid-4" style="margin-top: 40px">
+          <div class="card blue">
+            <span class="icon">🎯</span>
+            <h3>Specific</h3>
+            <p>Clearly define what you want to achieve</p>
+            <p style="margin-top: 10px; font-size: 0.9em; color: #888">
+              ❌ "Learn Python"
+            </p>
+            <p style="font-size: 0.9em; color: #2ecc71">
+              ✅ "Build a web scraper in Python"
+            </p>
+          </div>
+          <div class="card blue">
+            <span class="icon">📊</span>
+            <h3>Measurable</h3>
+            <p>Track your progress with numbers</p>
+            <p style="margin-top: 10px; font-size: 0.9em; color: #888">
+              ❌ "Get better at guitar"
+            </p>
+            <p style="font-size: 0.9em; color: #2ecc71">
+              ✅ "Play 3 songs fluently"
+            </p>
+          </div>
+          <div class="card blue">
+            <span class="icon">✅</span>
+            <h3>Achievable</h3>
+            <p>Challenging but realistic</p>
+            <p style="margin-top: 10px; font-size: 0.9em; color: #888">
+              ❌ "Master AI in 1 week"
+            </p>
+            <p style="font-size: 0.9em; color: #2ecc71">
+              ✅ "Complete one AI course"
+            </p>
+          </div>
+          <div class="card blue">
+            <span class="icon">🎪</span>
+            <h3>Relevant</h3>
+            <p>Aligned with your bigger goals</p>
+            <p style="margin-top: 10px; font-size: 0.9em">
+              Does this skill move you toward your long-term vision?
+            </p>
+          </div>
+        </div>
+        <div class="card blue" style="margin-top: 30px">
+          <span class="icon">⏰</span>
+          <h3>Time-Bound</h3>
+          <p>Set a deadline to create urgency</p>
+          <p style="margin-top: 10px; font-size: 0.9em; color: #888">
+            ❌ "Learn Spanish someday"
+          </p>
+          <p style="font-size: 0.9em; color: #2ecc71">
+            ✅ "Have a 10-minute conversation in Spanish by March 31st"
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 20: Purposeful Practice -->
+    <div class="slide">
+      <h2>Purposeful Practice</h2>
+      <div class="content">
+        <p class="emphasis">
+          Practice doesn't make perfect. Perfect practice makes perfect.
+        </p>
+        <div class="card green" style="margin-top: 40px">
+          <h3>What is Purposeful Practice?</h3>
+          <p style="margin-top: 15px">
+            Going beyond mindless repetition to focus on
+            <strong>deliberate improvement</strong> of specific skills with
+            immediate feedback
+          </p>
+        </div>
+        <div class="two-column" style="margin-top: 30px">
+          <div class="card red">
+            <h3>❌ Ordinary Practice</h3>
+            <ul>
+              <li>Comfortable and automatic</li>
+              <li>No specific goal</li>
+              <li>No feedback</li>
+              <li>Just "putting in time"</li>
+            </ul>
+          </div>
+          <div class="card green">
+            <h3>✅ Purposeful Practice</h3>
+            <ul>
+              <li>Challenging and focused</li>
+              <li>Clear, specific goals</li>
+              <li>Immediate feedback</li>
+              <li>Requires full attention</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 21: Elements of Purposeful Practice -->
+    <div class="slide">
+      <h2>The 5 Elements of Purposeful Practice</h2>
+      <div class="content">
+        <div class="card yellow" style="margin-bottom: 25px">
+          <span class="icon">1️⃣</span>
+          <h3>Well-Defined Goals</h3>
+          <p>Break down skills into specific components to practice</p>
+          <p style="margin-top: 10px; color: #888">
+            Example: Instead of "practice piano," focus on "master the left-hand
+            arpeggios in measure 12-16"
+          </p>
+        </div>
+        <div class="card yellow" style="margin-bottom: 25px">
+          <span class="icon">2️⃣</span>
+          <h3>Intense Focus</h3>
+          <p>Give your complete attention - no multitasking</p>
+          <p style="margin-top: 10px; color: #888">
+            If you're comfortable, you're not learning
+          </p>
+        </div>
+        <div class="card yellow" style="margin-bottom: 25px">
+          <span class="icon">3️⃣</span>
+          <h3>Immediate Feedback</h3>
+          <p>Know right away if you're doing it correctly</p>
+          <p style="margin-top: 10px; color: #888">
+            Use a coach, recording, or self-assessment metrics
+          </p>
+        </div>
+        <div class="two-column">
+          <div class="card yellow">
+            <span class="icon">4️⃣</span>
+            <h3>Get Uncomfortable</h3>
+            <p>Work at the edge of your ability</p>
+            <p style="margin-top: 10px; color: #888">
+              Growth happens outside comfort zones
+            </p>
+          </div>
+          <div class="card yellow">
+            <span class="icon">5️⃣</span>
+            <h3>Build on Previous Skills</h3>
+            <p>Master basics before advanced techniques</p>
+            <p style="margin-top: 10px; color: #888">
+              Layered learning creates expertise
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 22: Practice Example -->
+    <div class="slide">
+      <h2>Purposeful Practice in Action</h2>
+      <div class="content">
+        <p style="margin-bottom: 30px; font-size: 1.3em">
+          Let's say you want to learn <strong>public speaking</strong>
+        </p>
+
+        <div class="card red" style="margin-bottom: 30px">
+          <h3>❌ Ordinary Approach</h3>
+          <p style="margin-top: 15px">
+            "I'll give lots of presentations and hope I get better over time"
+          </p>
+          <ul style="font-size: 1.1em">
+            <li>No specific focus</li>
+            <li>Repeating same mistakes</li>
+            <li>Improvement is slow or nonexistent</li>
+          </ul>
+        </div>
+
+        <div class="card green">
+          <h3>✅ Purposeful Practice Approach</h3>
+          <p style="margin-top: 15px">
+            <strong>Week 1 Goal:</strong> Improve eye contact
+          </p>
+          <ul style="font-size: 1.1em">
+            <li>Record yourself presenting</li>
+            <li>Count seconds of eye contact vs. looking away</li>
+            <li>Practice maintaining eye contact for 3-5 seconds per person</li>
+            <li>Get feedback from trusted friend</li>
+            <li>Repeat with new focus next week (e.g., vocal variety)</li>
+          </ul>
+        </div>
+
+        <p class="emphasis" style="margin-top: 40px">
+          Break it down → Practice specifically → Get feedback → Repeat
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 23: Action Plan -->
+    <div class="slide">
+      <h2>Your 12-Week Action Plan</h2>
+      <div class="content">
+        <div class="grid-4">
+          <div class="card green">
+            <span class="icon">1️⃣</span>
+            <h3>Week 1</h3>
+            <p><strong>Audit & Setup</strong></p>
+            <p>Choose skill, setup PKM, map knowledge</p>
+          </div>
+          <div class="card green">
+            <span class="icon">2️⃣</span>
+            <h3>Weeks 2-4</h3>
+            <p><strong>Build Foundation</strong></p>
+            <p>Learn trunk knowledge, practice daily</p>
+          </div>
+          <div class="card green">
+            <span class="icon">3️⃣</span>
+            <h3>Weeks 5-8</h3>
+            <p><strong>Accelerate</strong></p>
+            <p>Connect concepts, build project, teach others</p>
+          </div>
+          <div class="card green">
+            <span class="icon">4️⃣</span>
+            <h3>Weeks 9-12</h3>
+            <p><strong>Refine & Reflect</strong></p>
+            <p>Review system, address gaps, set next goal</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 20: Quick Wins -->
+    <div class="slide">
+      <h2>Start Today: Quick Wins</h2>
+      <div class="content">
+        <ul style="font-size: 1.4em">
+          <li>📝 Set up a simple note-taking system</li>
+          <li>⏰ Schedule 30 min of daily learning time</li>
+          <li>🧮 Use Feynman Technique on one concept</li>
+          <li>❓ Identify one "known unknown"</li>
+          <li>👥 Join one learning community</li>
+        </ul>
+        <p class="emphasis" style="margin-top: 80px">
+          Pick <span class="highlight">ONE</span> thing and do it today
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 21: Key Takeaway -->
+    <div class="slide">
+      <h2>Remember This</h2>
+      <div class="content">
+        <div class="quote" style="font-size: 2em">
+          You're not building a library<br /><br />
+          You're building a <span class="highlight">CAPABILITY</span>
+        </div>
+        <p class="emphasis" style="margin-top: 80px; font-size: 2em">
+          The goal isn't to know everything<br /><br />
+          It's to know how to learn <span class="highlight">ANYTHING</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 22: Resources -->
+    <div class="slide">
+      <h2>Recommended Systems & Tools</h2>
+      <div class="content">
+        <div class="two-column">
+          <div class="card yellow">
+            <h3>📝 Zettelkasten Method</h3>
+            <p>Each idea gets its own note</p>
+            <p style="margin-top: 15px">Notes link to each other</p>
+            <p style="margin-top: 15px">Patterns emerge from connections</p>
+          </div>
+          <div class="card yellow">
+            <h3>🎯 Progressive Summarization</h3>
+            <p>Read → Highlight → Bold → Summary</p>
+            <p style="margin-top: 15px">
+              Each layer makes info more actionable
+            </p>
+          </div>
+        </div>
+        <div class="card yellow" style="margin-top: 30px">
+          <h3>📂 PARA Method</h3>
+          <p>
+            <strong>P</strong>rojects • <strong>A</strong>reas •
+            <strong>R</strong>esources • <strong>A</strong>rchives
+          </p>
+          <p style="margin-top: 15px">
+            Organize everything into these 4 categories
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 23: Common Mistakes -->
+    <div class="slide">
+      <h2>Common Learning Mistakes to Avoid</h2>
+      <div class="content">
+        <div class="grid-4">
+          <div class="card red">
+            <span class="icon">📖</span>
+            <h3>Passive Reading</h3>
+            <p>Highlighting without understanding</p>
+          </div>
+          <div class="card red">
+            <span class="icon">🎧</span>
+            <h3>Background Learning</h3>
+            <p>Podcasts while distracted</p>
+          </div>
+          <div class="card red">
+            <span class="icon">📚</span>
+            <h3>Collecting Not Learning</h3>
+            <p>Hoarding resources without using them</p>
+          </div>
+          <div class="card red">
+            <span class="icon">🔁</span>
+            <h3>Endless Rereading</h3>
+            <p>Repetition without recall practice</p>
+          </div>
+        </div>
+        <p class="emphasis" style="margin-top: 50px">
+          Active learning > Passive consumption
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 24: Success Metrics -->
+    <div class="slide">
+      <h2>How to Measure Your Progress</h2>
+      <div class="content">
+        <div class="card green" style="margin-bottom: 30px">
+          <h3>📊 Output-Based Metrics</h3>
+          <ul>
+            <li>Can you teach it to someone else?</li>
+            <li>Can you apply it to solve real problems?</li>
+            <li>Can you explain it without notes?</li>
+          </ul>
+        </div>
+        <div class="two-column">
+          <div class="card green">
+            <h3>⚡ Efficiency</h3>
+            <p>Learning faster than before?</p>
+            <p style="margin-top: 15px">Less frustration?</p>
+          </div>
+          <div class="card green">
+            <h3>🔄 Retention</h3>
+            <p>Remember it after a week?</p>
+            <p style="margin-top: 15px">After a month?</p>
+          </div>
+        </div>
+        <p class="emphasis" style="margin-top: 40px">
+          Focus on <span class="highlight">understanding</span>, not just
+          completion
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 25: Final Quote -->
+    <div class="slide">
+      <h2>One Final Insight</h2>
+      <div class="content">
+        <div class="quote" style="font-size: 2.2em; margin-top: 100px">
+          "An investment in knowledge pays the best interest"
+          <br /><br />— Benjamin Franklin
+        </div>
+        <p class="emphasis" style="margin-top: 100px; font-size: 1.8em">
+          But only if you know <span class="highlight">HOW</span> to invest it
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 30: Homework -->
+    <div class="slide">
+      <h2>📋 Your Homework</h2>
+      <div class="content">
+        <div class="card yellow" style="margin-top: 60px; padding: 50px">
+          <h3 style="text-align: center; font-size: 2.5em; margin-bottom: 40px">
+            Complete this sentence:
+          </h3>
+          <p style="text-align: center; font-size: 2.2em; line-height: 2">
+            "After the Underdog Hackathon,<br /><br />
+            I want to get better at<br /><br />
+            <span class="highlight">_____________________</span>"
+          </p>
+        </div>
+        <p class="emphasis" style="margin-top: 60px; font-size: 1.6em">
+          Write it down. Make it SMART. Start with purposeful practice.
+        </p>
+        <p
+          style="
+            text-align: center;
+            margin-top: 40px;
+            font-size: 1.3em;
+            color: #888;
+          "
+        >
+          Share it with someone who will hold you accountable 💪
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 31: Your Theme -->
+    <div class="slide">
+      <div class="center">
+        <h1 style="font-size: 5em; margin-bottom: 60px">🎯</h1>
+        <div
+          class="quote"
+          style="font-size: 3em; border: none; background: none; padding: 0"
+        >
+          <span class="highlight" style="font-size: 1.2em; padding: 20px 40px">
+            YOUR THEME
+          </span>
+        </div>
+        <p style="margin-top: 100px; font-size: 2em; line-height: 1.8">
+          Learn, Practice, Master, Repeat
+        </p>
+        <p style="margin-top: 60px; font-size: 1.5em; color: #888">
+          The journey of a thousand miles begins with a single step 🚀
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 32: Final -->
+    <div class="slide">
+      <div class="center">
+        <h1>🧠 LEARNING HOW TO LEARN</h1>
+        <div class="quote" style="margin-top: 80px; font-size: 2em">
+          "Learning how to learn is life's most important skill"
+        </div>
+        <p class="emphasis" style="margin-top: 80px; font-size: 1.8em">
+          The best time to start was yesterday<br /><br />
+          The second best time is <span class="highlight">NOW</span>
+        </p>
+        <p style="margin-top: 60px; font-size: 1.3em; color: #888">
+          Thank you! Now go learn something amazing. 🚀
+        </p>
+      </div>
+    </div>
+
+    <div class="slide-number">
+      <span id="current-slide">1</span> / <span id="total-slides">30</span>
+    </div>
+
+    <div class="controls">
+      <button onclick="previousSlide()">← Previous</button>
+      <button onclick="nextSlide()">Next →</button>
+    </div>
+
+    <script>
+      let currentSlide = 0;
+      const slides = document.querySelectorAll(".slide");
+      const totalSlides = slides.length;
+
+      document.getElementById("total-slides").textContent = totalSlides;
+
+      function showSlide(n) {
+        slides[currentSlide].classList.remove("active");
+        currentSlide = (n + totalSlides) % totalSlides;
+        slides[currentSlide].classList.add("active");
+        document.getElementById("current-slide").textContent = currentSlide + 1;
+      }
+
+      function nextSlide() {
+        showSlide(currentSlide + 1);
+      }
+
+      function previousSlide() {
+        showSlide(currentSlide - 1);
+      }
+
+      // Keyboard navigation
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === " ") {
+          e.preventDefault();
+          nextSlide();
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          previousSlide();
+        }
+      });
+
+      // Touch/swipe support
+      let touchStartX = 0;
+      let touchEndX = 0;
+
+      document.addEventListener("touchstart", (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      });
+
+      document.addEventListener("touchend", (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        handleSwipe();
+      });
+
+      function handleSwipe() {
+        if (touchEndX < touchStartX - 50) nextSlide();
+        if (touchEndX > touchStartX + 50) previousSlide();
+      }
+    </script>
+  </body>
+</html>
